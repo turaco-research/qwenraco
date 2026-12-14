@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this experimental report and acknowledge the original model and dataset."
+title: "Qwenraco: Direct weight edits for English to Cameroonian Pidgin translation"
+type: software
+authors:
+  - name: Turaco Research
+abstract: >-
+  An experimental study of direct weight changes to Qwen3.5-0.8B using
+  English and Cameroonian Pidgin parallel text. The edits improved selected
+  lexical measures but did not yield a reliable translator.
+keywords:
+  - weight-space programming
+  - Cameroonian Pidgin English
+  - Kamtok
+  - machine translation
+  - Qwen

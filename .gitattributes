@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.npy binary
+*.npz binary
+*.csv -text
+*.json -text
+*.log -text
+experiment/direct/*-validation.json linguist-generated=true
+experiment/direct/*-test.json linguist-generated=true
+experiment/direct/review.html linguist-generated=true
+experiment/direct/comparison.csv linguist-generated=true

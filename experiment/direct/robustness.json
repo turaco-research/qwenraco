@@ -1,0 +1,169 @@
+{
+ "no_shared_source_4gram": {
+  "n": 76,
+  "models": {
+   "base": {
+    "chrf": 12.854132649140633,
+    "corpus": 13.805831847691943,
+    "cap": 76,
+    "copies": 0,
+    "correct": 22,
+    "generated": 2751,
+    "reference": 941,
+    "precision": 0.7997091966557616,
+    "recall": 2.3379383634431457,
+    "micro": 1.191765980498375,
+    "macro": 1.0865568909985248
+   },
+   "instructed": {
+    "chrf": 25.93131407841967,
+    "corpus": 26.49496078180878,
+    "cap": 3,
+    "copies": 35,
+    "correct": 2,
+    "generated": 88,
+    "reference": 941,
+    "precision": 2.272727272727273,
+    "recall": 0.21253985122210414,
+    "micro": 0.38872691933916426,
+    "macro": 0.5952380952380952
+   },
+   "structural": {
+    "chrf": 19.869413747530903,
+    "corpus": 20.72351062944987,
+    "cap": 1,
+    "copies": 18,
+    "correct": 0,
+    "generated": 74,
+    "reference": 941,
+    "precision": 0.0,
+    "recall": 0.0,
+    "micro": 0.0,
+    "macro": 0.0
+   },
+   "shuffled": {
+    "chrf": 18.545471546267652,
+    "corpus": 18.88496882814467,
+    "cap": 5,
+    "copies": 1,
+    "correct": 4,
+    "generated": 434,
+    "reference": 941,
+    "precision": 0.9216589861751152,
+    "recall": 0.4250797024442083,
+    "micro": 0.5818181818181818,
+    "macro": 0.6067251461988304
+   },
+   "final": {
+    "chrf": 21.570723748528998,
+    "corpus": 21.753734630723297,
+    "cap": 3,
+    "copies": 4,
+    "correct": 55,
+    "generated": 348,
+    "reference": 941,
+    "precision": 15.804597701149426,
+    "recall": 5.844845908607864,
+    "micro": 8.533747090768037,
+    "macro": 9.801363757801251
+   },
+   "copy": {
+    "chrf": 26.88355005187318,
+    "corpus": 27.652968361388837,
+    "cap": 0,
+    "copies": 76,
+    "correct": 0,
+    "generated": 0,
+    "reference": 941,
+    "precision": 0.0,
+    "recall": 0.0,
+    "micro": 0.0,
+    "macro": 0.0
+   }
+  }
+ },
+ "shared_source_4gram": {
+  "n": 116,
+  "models": {
+   "base": {
+    "chrf": 13.765452640492837,
+    "corpus": 14.811931156751646,
+    "cap": 116,
+    "copies": 0,
+    "correct": 28,
+    "generated": 3932,
+    "reference": 1577,
+    "precision": 0.7121057985757884,
+    "recall": 1.7755231452124287,
+    "micro": 1.0165184243964422,
+    "macro": 0.9512493653380315
+   },
+   "instructed": {
+    "chrf": 26.500643983297003,
+    "corpus": 27.119089266141373,
+    "cap": 4,
+    "copies": 46,
+    "correct": 9,
+    "generated": 198,
+    "reference": 1577,
+    "precision": 4.545454545454546,
+    "recall": 0.570703868103995,
+    "micro": 1.0140845070422535,
+    "macro": 1.0458717527683046
+   },
+   "structural": {
+    "chrf": 20.647257312572464,
+    "corpus": 21.244288728652734,
+    "cap": 1,
+    "copies": 26,
+    "correct": 3,
+    "generated": 102,
+    "reference": 1577,
+    "precision": 2.9411764705882355,
+    "recall": 0.19023462270133165,
+    "micro": 0.357355568790947,
+    "macro": 0.2659186279875935
+   },
+   "shuffled": {
+    "chrf": 18.330352103835747,
+    "corpus": 18.915095080995194,
+    "cap": 9,
+    "copies": 2,
+    "correct": 17,
+    "generated": 827,
+    "reference": 1577,
+    "precision": 2.0556227327690446,
+    "recall": 1.0779961953075459,
+    "micro": 1.4143094841930117,
+    "macro": 1.3498123352333868
+   },
+   "final": {
+    "chrf": 21.221444750656932,
+    "corpus": 21.583572747145034,
+    "cap": 5,
+    "copies": 0,
+    "correct": 113,
+    "generated": 582,
+    "reference": 1577,
+    "precision": 19.415807560137456,
+    "recall": 7.165504121750159,
+    "micro": 10.46780917091246,
+    "macro": 11.441427966325728
+   },
+   "copy": {
+    "chrf": 28.233300231810887,
+    "corpus": 28.72748430171688,
+    "cap": 0,
+    "copies": 116,
+    "correct": 0,
+    "generated": 0,
+    "reference": 1577,
+    "precision": 0.0,
+    "recall": 0.0,
+    "micro": 0.0,
+    "macro": 0.0
+   }
+  }
+ },
+ "exact_overlaps": 0
+}

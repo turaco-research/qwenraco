@@ -1,0 +1,7 @@
+colorama==0.4.6
+lxml==6.2.1
+numpy==2.5.5
+portalocker==4.4.2
+regex==2026.12.10
+sacrebleu==2.6.0
+tabulate==0.10.0

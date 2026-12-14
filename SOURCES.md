@@ -27,4 +27,4 @@ The English and WES excerpts in the articles, logs, JSON, CSV and review page ar
 - [SacreBLEU](https://github.com/mjpost/sacrebleu) for character overlap, based on Maja Popović’s [chrF](https://aclanthology.org/W15-3049/). Added-word F1 is a study-specific diagnostic. It has no speaker-validation claim.
 - [Pinned dependencies](requirements.txt) and [input file digests](scripts/inputs.json).
 
-The licenses above refer to their respective upstream materials. No additional license for Turaco Research’s original writing or code is included here.
+Turaco Research’s software and associated documentation are covered by the [MIT license](LICENSE). The upstream model and dataset retain their respective licenses.
